@@ -384,3 +384,77 @@ button:hover {
 .newsletter-container button:hover {
     background-color: #e69500;
 }
+/* Navigation */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+}
+
+#menu-toggle {
+    display: none;
+    cursor: pointer;
+    padding: 8px 12px;
+    font-size: 22px;
+}
+
+/* Mobile Navigation */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-wrap: wrap;
+    }
+
+    #menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    nav.active {
+        display: flex;
+    }
+}
+/* Smooth Scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Prevent sections from hiding behind the header */
+
+section {
+    scroll-margin-top: 80px;
+}
+/* Keyboard Accessibility */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 4px;
+}
+
+/* Better text readability */
+
+body {
+    line-height: 1.6;
+}
