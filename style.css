@@ -331,3 +331,56 @@ button:hover {
 .blog-card a:hover {
     background-color: #141e30;
 }
+
+/* Newsletter Section */
+#newsletter {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #243b55;
+    color: white;
+}
+
+#newsletter h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+#newsletter p {
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.newsletter-container {
+    max-width: 500px;
+    margin: auto;
+}
+
+.newsletter-container form {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.newsletter-container input {
+    flex: 1;
+    min-width: 220px;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.newsletter-container button {
+    padding: 12px 20px;
+    background-color: #f5a623;
+    color: #243b55;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.newsletter-container button:hover {
+    background-color: #e69500;
+}
