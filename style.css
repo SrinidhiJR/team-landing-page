@@ -155,3 +155,42 @@ button:hover {
 .team-card p {
     line-height: 1.5;
 }
+#testimonials {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#testimonials h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.testimonial-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.testimonial-card {
+    background-color: white;
+    width: 250px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-card h3 {
+    color: #243b55;
+    margin-bottom: 15px;
+}
+
+.testimonial-card p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.testimonial-card h4 {
+    color: #f5a623;
+}
