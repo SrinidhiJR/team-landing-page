@@ -194,3 +194,36 @@ button:hover {
 .testimonial-card h4 {
     color: #f5a623;
 }
+/* FAQ Section */
+#faq {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#faq h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+.faq-card {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.faq-card h3 {
+    color: #243b55;
+    margin-bottom: 10px;
+}
+
+.faq-card p {
+    line-height: 1.6;
+}
